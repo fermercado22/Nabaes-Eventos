@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<!-- ── SEO básico ── -->
+<title>Nabaes Eventos | Eventos exclusivos en Costa Atlántica</title>
+<meta name="description" content="Diseño, producción y coordinación integral de eventos exclusivos en Pinamar, Cariló y Villa Gesell. Bodas, corporativos y celebraciones privadas en la Costa Atlántica argentina."/>
+<meta name="robots" content="index, follow"/>
+<meta name="theme-color" content="#1a1a2e"/>
+<link rel="canonical" href="https://nabaeseventos.com.ar/"/>
+
+<!-- ── Open Graph ── -->
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://nabaeseventos.com.ar/"/>
+<meta property="og:title" content="Nabaes Eventos | Eventos exclusivos en Costa Atlántica"/>
+<meta property="og:description" content="Diseño, producción y coordinación integral de eventos exclusivos en Pinamar, Cariló y Villa Gesell."/>
+<meta property="og:image" content="https://images.pexels.com/photos/30858894/pexels-photo-30858894.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&dpr=1"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="es_AR"/>
+<meta property="og:site_name" content="Nabaes Eventos"/>
+
+<!-- ── Twitter Card ── -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Nabaes Eventos | Eventos exclusivos en Costa Atlántica"/>
+<meta name="twitter:description" content="Diseño, producción y coordinación integral de eventos exclusivos en Pinamar, Cariló y Villa Gesell."/>
+<meta name="twitter:image" content="https://images.pexels.com/photos/30858894/pexels-photo-30858894.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&dpr=1"/>
+
+<!-- ── Performance: preconnect ── -->
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link rel="preconnect" href="https://images.pexels.com"/>
+<link rel="preconnect" href="https://cdn.tailwindcss.com"/>
+
+<!-- ── Performance: preload hero image ── -->
+<link rel="preload" as="image" href="https://images.pexels.com/photos/30858894/pexels-photo-30858894.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&dpr=1"/>
+
+<!-- ── Fuentes ── -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+
+<!-- ── Tailwind ── -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          primary: "#1a1a2e",
+          "on-primary": "#ffffff",
+          secondary: "#404242",
+          surface: "#f9f9f9",
+          "surface-container-lowest": "#ffffff",
+          "surface-container": "#eeeeee",
+          "on-surface": "#1a1c1c",
+        },
+        fontFamily: {
+          display: ["'Playfair Display'", "serif"],
+          sans: ["'Inter'", "sans-serif"],
+        },
+        maxWidth: { site: "1440px" },
+      }
+    }
+  }
+</script>
+
+<!-- ── JSON-LD Schema ── -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EventPlanner",
+  "name": "Nabaes Eventos",
+  "description": "Diseño, producción y coordinación integral de eventos exclusivos en la Costa Atlántica argentina.",
+  "url": "https://nabaeseventos.com.ar",
+  "telephone": "+5491100000000",
+  "email": "info@nabaeseventos.com.ar",
+  "image": "https://images.pexels.com/photos/30858894/pexels-photo-30858894.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&dpr=1",
+  "priceRange": "$$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "Buenos Aires",
+    "addressCountry": "AR"
+  },
+  "areaServed": [
+    { "@type": "City", "name": "Pinamar" },
+    { "@type": "City", "name": "Cariló" },
+    { "@type": "City", "name": "Villa Gesell" }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Servicios de eventos",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bodas y Casamientos" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Eventos Corporativos" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Celebraciones Privadas" } }
+    ]
+  }
+}
+</script>
+
+<style>
+  * { box-sizing: border-box; }
+
+  /* ── Skip to content (accesibilidad) ── */
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 1rem;
+    z-index: 9999;
+    background: #1a1a2e;
+    color: #fff;
+    padding: 0.5rem 1rem;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .skip-link:focus { left: 1rem; }
+
+  /* ── Tipografía ── */
+  .font-display { font-family: 'Playfair Display', serif; }
+  .font-sans    { font-family: 'Inter', sans-serif; }
+  .label-caps   { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; }
+
+  /* ── Íconos material ── */
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+  }
+
+  /* ── Hero image ── */
+  .hero-img {
+    filter: brightness(0.85);
+    transform: scale(1.04);
+    will-change: transform;
+  }
+  .hero-overlay {
+    background: linear-gradient(
+      to bottom,
+      rgba(5,5,20,0.50) 0%,
+      rgba(5,5,20,0.42) 40%,
+      rgba(5,5,20,0.48) 60%,
+      rgba(5,5,20,0.78) 100%
+    );
+  }
+
+  /* ── Imágenes de servicio / portfolio ── */
+  .soft-img { filter: brightness(0.96); }
+
+  /* ── Portfolio grid ── */
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  @media (min-width: 640px) {
+    .portfolio-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+  }
+  @media (min-width: 1024px) {
+    .portfolio-grid {
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: 280px 280px;
+      gap: 24px;
+    }
+    .p-large  { grid-column: span 2; grid-row: span 2; }
+    .p-wide   { grid-column: span 2; }
+  }
+  .portfolio-grid > div { min-height: 220px; }
+  @media (min-width: 640px) { .portfolio-grid > div { min-height: 260px; } }
+
+  /* ── Hamburger line ── */
+  .ham-line {
+    display: block; width: 22px; height: 2px;
+    background: currentColor; transition: all 0.3s;
+    transform-origin: center;
+  }
+  #hamburger.open .ham-line:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+  #hamburger.open .ham-line:nth-child(2) { opacity: 0; }
+  #hamburger.open .ham-line:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+  /* ── Scroll suave ── */
+  html { scroll-behavior: smooth; }
+
+  /* ── Transición fade-in ── */
+  .fade-section {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.9s ease, transform 0.9s ease;
+  }
+  .fade-section.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── Focus visible global ── */
+  :focus-visible {
+    outline: 2px solid #1a1a2e;
+    outline-offset: 3px;
+  }
+</style>
+</head>
+<body class="bg-surface text-on-surface" style="font-family:'Inter',sans-serif;">
+
+<!-- Skip to content -->
+<a class="skip-link" href="#main-content">Ir al contenido principal</a>
+
+<!-- ═══════════════════════════ NAV ═══════════════════════════ -->
+<nav aria-label="Navegación principal" class="fixed top-0 w-full z-50 bg-white/85 backdrop-blur-md border-b border-black/8">
+  <div class="flex justify-between items-center h-16 md:h-20 px-5 sm:px-8 lg:px-20 max-w-site mx-auto">
+
+    <!-- Logo -->
+    <a href="/" aria-label="Nabaes Eventos — inicio" class="flex flex-col leading-none">
+      <span class="font-display text-primary font-semibold" style="font-size:clamp(14px,2.5vw,20px);letter-spacing:-0.02em;">NABAES EVENTOS</span>
+      <span class="label-caps text-secondary" style="font-size:8px;letter-spacing:0.22em;">COSTA ATLÁNTICA</span>
+    </a>
+
+    <!-- Desktop links -->
+    <div class="hidden lg:flex items-center gap-7" role="list">
+      <a role="listitem" class="label-caps text-primary border-b border-primary pb-0.5" href="#servicios">SERVICIOS</a>
+      <a role="listitem" class="label-caps text-secondary hover:text-primary transition-colors duration-300" href="#portfolio">PORTFOLIO</a>
+      <a role="listitem" class="label-caps text-secondary hover:text-primary transition-colors duration-300" href="#nosotros">NOSOTROS</a>
+      <a role="listitem" class="label-caps text-secondary hover:text-primary transition-colors duration-300" href="#testimonios">TESTIMONIOS</a>
+      <a role="listitem" class="label-caps text-secondary hover:text-primary transition-colors duration-300" href="#contacto">CONTACTO</a>
+    </div>
+
+    <!-- Right side -->
+    <div class="flex items-center gap-3">
+      <a href="#contacto" class="hidden sm:inline-block bg-primary text-white label-caps px-5 py-2.5 hover:bg-transparent hover:text-primary border border-primary transition-all duration-400 text-xs">
+        CONSULTAR
+      </a>
+      <!-- Hamburger -->
+      <button id="hamburger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-menu" class="lg:hidden flex flex-col gap-[5px] p-2 text-primary">
+        <span class="ham-line" aria-hidden="true"></span>
+        <span class="ham-line" aria-hidden="true"></span>
+        <span class="ham-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-black/8 px-5 py-6 flex flex-col gap-5 shadow-lg">
+    <a class="label-caps text-primary" href="#servicios">SERVICIOS</a>
+    <a class="label-caps text-secondary" href="#portfolio">PORTFOLIO</a>
+    <a class="label-caps text-secondary" href="#nosotros">NOSOTROS</a>
+    <a class="label-caps text-secondary" href="#testimonios">TESTIMONIOS</a>
+    <a class="label-caps text-secondary" href="#contacto">CONTACTO</a>
+    <a href="#contacto" class="sm:hidden mt-2 w-full text-center bg-primary text-white label-caps px-5 py-3 border border-primary text-xs">
+      CONSULTAR
+    </a>
+  </div>
+</nav>
+
+<main id="main-content">
+
+<!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+<section aria-label="Portada" class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+  <img
+    class="hero-img absolute inset-0 w-full h-full object-cover object-center"
+    src="https://images.pexels.com/photos/30858894/pexels-photo-30858894.jpeg?auto=compress&cs=tinysrgb&w=1920&h=1080&dpr=1"
+    alt="Boda elegante en la costa al atardecer"
+    fetchpriority="high"
+    decoding="sync"
+    width="1920"
+    height="1080"
+  />
+  <div class="absolute inset-0 hero-overlay" aria-hidden="true"></div>
+
+  <div class="relative z-10 text-center text-white px-5 sm:px-8 max-w-4xl mx-auto">
+    <p class="label-caps mb-4 sm:mb-6" style="color:rgba(255,255,255,0.80);font-size:clamp(9px,1.5vw,11px);">
+      PINAMAR &nbsp;•&nbsp; CARILÓ &nbsp;•&nbsp; VILLA GESELL
+    </p>
+    <h1 class="font-display italic mb-4 sm:mb-6 leading-tight"
+        style="font-size:clamp(36px,7vw,84px);color:#fff;text-shadow:0 2px 8px rgba(0,0,0,0.70), 0 4px 40px rgba(0,0,0,0.60), 0 0 80px rgba(0,0,0,0.35);">
+      Eventos exclusivos<br/>en la Costa
+    </h1>
+    <p class="mb-8 sm:mb-12" style="color:rgba(255,255,255,0.95);font-size:clamp(15px,2vw,18px);font-weight:300;line-height:1.7;text-shadow:0 1px 12px rgba(0,0,0,0.65);">
+      Diseño, producción y coordinación integral.
+    </p>
+    <a href="#contacto"
+       class="inline-block border-2 border-white text-white label-caps hover:bg-white hover:text-primary transition-all duration-500"
+       style="padding:clamp(12px,2vw,20px) clamp(24px,4vw,48px);font-size:clamp(10px,1.2vw,12px);">
+      RESERVAS &amp; CONSULTAS
+    </a>
+  </div>
+
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce" aria-hidden="true">
+    <span class="material-symbols-outlined text-white opacity-70">expand_more</span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ SERVICIOS ═══════════════════════════ -->
+<section id="servicios" aria-labelledby="servicios-titulo" class="fade-section py-16 sm:py-24 lg:py-36 px-5 sm:px-8 lg:px-20 max-w-site mx-auto">
+  <div class="mb-10 sm:mb-14">
+    <p class="label-caps text-secondary mb-3">NUESTROS SERVICIOS</p>
+    <h2 id="servicios-titulo" class="font-display text-on-surface" style="font-size:clamp(28px,4vw,48px);font-weight:400;">Experiencias a medida</h2>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10">
+
+    <!-- Servicio 1 -->
+    <article class="group cursor-pointer">
+      <div class="overflow-hidden mb-5 aspect-[3/4]">
+        <img class="soft-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+             src="https://images.pexels.com/photos/169194/pexels-photo-169194.jpeg?auto=compress&cs=tinysrgb&w=800&h=1067&dpr=1"
+             alt="Ceremonia de boda en la playa con arco floral y vista al mar"
+             loading="lazy" decoding="async" width="800" height="1067"/>
+      </div>
+      <h3 class="font-display text-on-surface mb-2" style="font-size:clamp(20px,2.5vw,32px);font-weight:400;">Bodas &amp; Casamientos</h3>
+      <p class="text-secondary mb-4 leading-relaxed" style="font-size:15px;">Celebrá el día más especial frente al mar. Cada detalle diseñado para una boda única e irrepetible.</p>
+      <a class="inline-flex items-center label-caps border-b border-primary py-1 hover:pr-3 transition-all duration-300 text-primary text-xs" href="#contacto">
+        CONSULTAR <span class="material-symbols-outlined ml-1" aria-hidden="true" style="font-size:16px;">arrow_forward</span>
+      </a>
+    </article>
+
+    <!-- Servicio 2 -->
+    <article class="group cursor-pointer lg:mt-16">
+      <div class="overflow-hidden mb-5 aspect-[3/4]">
+        <img class="soft-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+             src="https://images.pexels.com/photos/11994907/pexels-photo-11994907.jpeg?auto=compress&cs=tinysrgb&w=800&h=1067&dpr=1"
+             alt="Cena de gala elegante al aire libre en la costa"
+             loading="lazy" decoding="async" width="800" height="1067"/>
+      </div>
+      <h3 class="font-display text-on-surface mb-2" style="font-size:clamp(20px,2.5vw,32px);font-weight:400;">Eventos Corporativos</h3>
+      <p class="text-secondary mb-4 leading-relaxed" style="font-size:15px;">Lanzamientos, team buildings y galas empresariales con producción integral en los mejores venues.</p>
+      <a class="inline-flex items-center label-caps border-b border-primary py-1 hover:pr-3 transition-all duration-300 text-primary text-xs" href="#contacto">
+        CONSULTAR <span class="material-symbols-outlined ml-1" aria-hidden="true" style="font-size:16px;">arrow_forward</span>
+      </a>
+    </article>
+
+    <!-- Servicio 3 -->
+    <article class="group cursor-pointer sm:col-span-2 lg:col-span-1">
+      <div class="overflow-hidden mb-5 aspect-[3/4] sm:aspect-[3/2] lg:aspect-[3/4]">
+        <img class="soft-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+             src="https://images.pexels.com/photos/8070984/pexels-photo-8070984.jpeg?auto=compress&cs=tinysrgb&w=800&h=1067&dpr=1"
+             alt="Amigos brindando con champagne y bengalas al atardecer en la playa"
+             loading="lazy" decoding="async" width="800" height="1067"/>
+      </div>
+      <h3 class="font-display text-on-surface mb-2" style="font-size:clamp(20px,2.5vw,32px);font-weight:400;">Celebraciones Privadas</h3>
+      <p class="text-secondary mb-4 leading-relaxed" style="font-size:15px;">Cumpleaños, aniversarios y fiestas exclusivas coordinadas con precisión y una estética impecable.</p>
+      <a class="inline-flex items-center label-caps border-b border-primary py-1 hover:pr-3 transition-all duration-300 text-primary text-xs" href="#contacto">
+        CONSULTAR <span class="material-symbols-outlined ml-1" aria-hidden="true" style="font-size:16px;">arrow_forward</span>
+      </a>
+    </article>
+
+  </div>
+</section>
+
+<!-- ═══════════════════════════ NOSOTROS ═══════════════════════════ -->
+<section id="nosotros" aria-labelledby="nosotros-titulo" class="fade-section py-16 sm:py-24 lg:py-36 bg-white overflow-hidden">
+  <div class="px-5 sm:px-8 lg:px-20 max-w-site mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+
+      <!-- Texto -->
+      <div>
+        <p class="label-caps text-secondary mb-4">SOBRE NOSOTROS</p>
+        <h2 id="nosotros-titulo" class="font-display italic mb-6" style="font-size:clamp(28px,4vw,48px);font-weight:400;">El arte de crear momentos</h2>
+        <p class="text-on-surface mb-5 leading-relaxed" style="font-size:clamp(15px,1.8vw,18px);font-weight:300;line-height:1.85;">
+          Creemos que un evento es mucho más que una reunión: es una historia que se cuenta a través de cada detalle. Desde la iluminación hasta la elección del venue, cada decisión está pensada para crear una experiencia sensorial única y memorable.
+        </p>
+        <p class="text-secondary mb-10 leading-relaxed" style="font-size:15px;line-height:1.75;">
+          Trabajamos en Pinamar, Cariló y Villa Gesell, los destinos más exclusivos de la Costa Atlántica argentina. Nos especializamos en transformar cada visión en una realidad elegante y sin contratiempos.
+        </p>
+        <a href="#contacto"
+           class="inline-block bg-primary text-white label-caps px-8 py-4 border border-primary hover:bg-transparent hover:text-primary transition-all duration-500 text-xs">
+          NUESTRA FILOSOFÍA
+        </a>
+      </div>
+
+      <!-- Imagen -->
+      <div class="relative">
+        <div class="border border-primary/10 p-5 sm:p-10">
+          <img class="soft-img w-full object-cover shadow-2xl aspect-square"
+               src="https://images.pexels.com/photos/15530618/pexels-photo-15530618.jpeg?auto=compress&cs=tinysrgb&w=900&h=900&dpr=1"
+               alt="Mesa de verano elegante con velas y copas al aire libre en la costa"
+               loading="lazy" decoding="async" width="900" height="900"/>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ PORTFOLIO ═══════════════════════════ -->
+<section id="portfolio" aria-labelledby="portfolio-titulo" class="fade-section py-16 sm:py-24 lg:py-36 px-5 sm:px-8 lg:px-20 max-w-site mx-auto">
+  <div class="text-center mb-12 sm:mb-20">
+    <p class="label-caps text-secondary mb-3 tracking-[0.28em]">NUESTRO TRABAJO</p>
+    <h2 id="portfolio-titulo" class="font-display italic" style="font-size:clamp(32px,6vw,80px);font-weight:400;">Una historia de excelencia</h2>
+  </div>
+
+  <div class="portfolio-grid" role="list" aria-label="Galería de eventos">
+    <div class="p-large relative group overflow-hidden border border-primary/5" role="listitem">
+      <img class="soft-img w-full h-full object-cover transition-all duration-1000 group-hover:scale-110"
+           src="https://images.pexels.com/photos/28119412/pexels-photo-28119412.jpeg?auto=compress&cs=tinysrgb&w=1200&h=900&dpr=1"
+           alt="Vista aérea de recepción de bodas en la costa"
+           loading="lazy" decoding="async" width="1200" height="900"/>
+      <div class="absolute inset-0 bg-primary/25 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6" aria-hidden="true">
+        <p class="label-caps text-white text-xs">GRAN GALA EN PINAMAR</p>
+      </div>
+    </div>
+    <div class="relative group overflow-hidden border border-primary/5" role="listitem">
+      <img class="soft-img w-full h-full object-cover transition-all duration-1000 group-hover:scale-110"
+           src="https://images.pexels.com/photos/15530615/pexels-photo-15530615.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&dpr=1"
+           alt="Recepción con mesas blancas frente al mar"
+           loading="lazy" decoding="async" width="800" height="800"/>
+      <div class="absolute inset-0 bg-primary/25 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6" aria-hidden="true">
+        <p class="label-caps text-white text-xs">MESA DE HONOR, CARILÓ</p>
+      </div>
+    </div>
+    <div class="relative group overflow-hidden border border-primary/5" role="listitem">
+      <img class="soft-img w-full h-full object-cover transition-all duration-1000 group-hover:scale-110"
+           src="https://images.pexels.com/photos/34221552/pexels-photo-34221552.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&dpr=1"
+           alt="Boda al aire libre con decoración en madera y vegetación"
+           loading="lazy" decoding="async" width="800" height="800"/>
+      <div class="absolute inset-0 bg-primary/25 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6" aria-hidden="true">
+        <p class="label-caps text-white text-xs">BODA EN CARILÓ</p>
+      </div>
+    </div>
+    <div class="p-wide relative group overflow-hidden border border-primary/5" role="listitem">
+      <img class="soft-img w-full h-full object-cover transition-all duration-1000 group-hover:scale-110"
+           src="https://images.pexels.com/photos/34722472/pexels-photo-34722472.jpeg?auto=compress&cs=tinysrgb&w=1400&h=700&dpr=1"
+           alt="Ceremonia de casamiento al atardecer frente al mar con invitados"
+           loading="lazy" decoding="async" width="1400" height="700"/>
+      <div class="absolute inset-0 bg-primary/25 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6" aria-hidden="true">
+        <p class="label-caps text-white text-xs">CEREMONIA EN VILLA GESELL</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-10 text-center">
+    <a class="label-caps border-b-2 border-primary pb-1.5 hover:tracking-widest transition-all duration-500 text-primary text-xs" href="#contacto">
+      VER TODO EL PORTFOLIO
+    </a>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ TESTIMONIOS ═══════════════════════════ -->
+<section id="testimonios" aria-labelledby="testimonios-titulo" class="fade-section py-16 sm:py-24 lg:py-36 bg-white">
+  <div class="px-5 sm:px-8 lg:px-20 max-w-site mx-auto">
+    <div class="text-center mb-10 sm:mb-16">
+      <p class="label-caps text-secondary mb-3 tracking-[0.28em]">TESTIMONIOS</p>
+      <h2 id="testimonios-titulo" class="font-display italic" style="font-size:clamp(24px,4vw,48px);font-weight:400;">Lo que dicen nuestros clientes</h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-8">
+      <figure class="p-7 sm:p-10 border border-primary/10 bg-surface">
+        <blockquote>
+          <p class="text-secondary mb-7 leading-relaxed" style="font-size:15px;line-height:1.8;">"Nabaes Eventos transformó nuestra boda en algo que superó todos nuestros sueños. Cada detalle fue perfecto, desde la ambientación hasta el timing de cada momento."</p>
+        </blockquote>
+        <figcaption class="border-t border-primary/10 pt-5">
+          <p class="label-caps text-primary text-xs">VALENTINA &amp; MARTÍN</p>
+          <p class="text-secondary mt-1" style="font-size:11px;">Boda en Cariló · Diciembre 2024</p>
+        </figcaption>
+      </figure>
+      <figure class="p-7 sm:p-10 border border-primary/10 bg-surface md:mt-8">
+        <blockquote>
+          <p class="text-secondary mb-7 leading-relaxed" style="font-size:15px;line-height:1.8;">"Organizaron el evento de fin de año de nuestra empresa con una profesionalidad impecable. El equipo es increíble y la atención al cliente, de otro nivel."</p>
+        </blockquote>
+        <figcaption class="border-t border-primary/10 pt-5">
+          <p class="label-caps text-primary text-xs">LUCIANA RAMOS</p>
+          <p class="text-secondary mt-1" style="font-size:11px;">Gala Corporativa en Pinamar · Noviembre 2024</p>
+        </figcaption>
+      </figure>
+      <figure class="p-7 sm:p-10 border border-primary/10 bg-surface">
+        <blockquote>
+          <p class="text-secondary mb-7 leading-relaxed" style="font-size:15px;line-height:1.8;">"Mi cumpleaños de 40 fue la fiesta de mis sueños. Cuidaron cada mínimo detalle y la sorpresa que organizaron me dejó sin palabras. ¡Los recomiendo 100%!"</p>
+        </blockquote>
+        <figcaption class="border-t border-primary/10 pt-5">
+          <p class="label-caps text-primary text-xs">ANDREA FUENTES</p>
+          <p class="text-secondary mt-1" style="font-size:11px;">Celebración Privada en Villa Gesell · Enero 2025</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ CTA CONTACTO ═══════════════════════════ -->
+<section id="contacto" aria-labelledby="contacto-titulo" class="fade-section bg-primary py-16 sm:py-24 lg:py-36 relative overflow-hidden">
+  <div class="relative z-10 px-5 sm:px-8 lg:px-20 max-w-site mx-auto text-center">
+    <p class="label-caps mb-5 tracking-[0.28em]" style="color:rgba(255,255,255,0.70);font-size:10px;">
+      PINAMAR &nbsp;•&nbsp; CARILÓ &nbsp;•&nbsp; VILLA GESELL
+    </p>
+    <h2 id="contacto-titulo" class="font-display italic text-white mb-8 sm:mb-12"
+        style="font-size:clamp(30px,5.5vw,80px);line-height:1.15;">
+      Hagamos algo<br/>inolvidable juntos.
+    </h2>
+    <p class="mb-10 sm:mb-16 max-w-xl mx-auto" style="color:rgba(255,255,255,0.85);font-size:clamp(14px,1.8vw,18px);font-weight:300;line-height:1.75;">
+      Aceptando consultas para la temporada 2025–2026.<br class="hidden sm:block"/>Asegurá tu fecha con nuestro equipo de producción.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center items-stretch sm:items-center">
+      <a href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer"
+         class="bg-white text-primary label-caps text-center px-8 py-4 sm:px-12 sm:py-5 border border-white hover:bg-transparent hover:text-white transition-all duration-500 text-xs">
+        ESCRIBINOS POR WHATSAPP
+      </a>
+      <a href="mailto:info@nabaeseventos.com.ar"
+         class="border border-white text-white label-caps text-center px-8 py-4 sm:px-12 sm:py-5 hover:bg-white hover:text-primary transition-all duration-500 text-xs">
+        ENVIAR MAIL
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+<footer class="bg-surface border-t border-primary/10 pt-14 sm:pt-20 pb-10">
+  <div class="px-5 sm:px-8 lg:px-20 max-w-site mx-auto">
+
+    <!-- Top grid -->
+    <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 mb-14">
+      <!-- Brand -->
+      <div class="col-span-2 lg:col-span-5">
+        <p class="font-display text-primary mb-1" style="font-size:clamp(18px,2.5vw,26px);letter-spacing:-0.02em;">NABAES EVENTOS</p>
+        <p class="label-caps text-secondary mb-5" style="font-size:9px;letter-spacing:0.22em;">COSTA ATLÁNTICA</p>
+        <p class="text-secondary max-w-xs leading-relaxed" style="font-size:14px;">Diseño, producción y coordinación integral de eventos exclusivos en la Costa Atlántica argentina.</p>
+        <p class="label-caps text-secondary mt-5" style="font-size:10px;">Pinamar &nbsp;•&nbsp; Cariló &nbsp;•&nbsp; Villa Gesell</p>
+      </div>
+
+      <!-- Redes -->
+      <nav aria-label="Redes sociales" class="col-span-1 lg:col-span-2 lg:col-start-7">
+        <p class="label-caps text-primary mb-5 text-xs">REDES</p>
+        <ul class="space-y-3">
+          <li><a class="label-caps text-secondary hover:text-primary transition-colors text-xs" href="#" rel="noopener noreferrer">INSTAGRAM</a></li>
+          <li><a class="label-caps text-secondary hover:text-primary transition-colors text-xs" href="#" rel="noopener noreferrer">FACEBOOK</a></li>
+          <li><a class="label-caps text-secondary hover:text-primary transition-colors text-xs" href="#" rel="noopener noreferrer">PINTEREST</a></li>
+        </ul>
+      </nav>
+
+      <!-- Servicios -->
+      <nav aria-label="Servicios" class="col-span-1 lg:col-span-2">
+        <p class="label-caps text-primary mb-5 text-xs">SERVICIOS</p>
+        <ul class="space-y-3">
+          <li><a class="label-caps text-secondary hover:text-primary transition-colors text-xs" href="#servicios">BODAS</a></li>
+          <li><a class="label-caps text-secondary hover:text-primary transition-colors text-xs" href="#servicios">CORPORATIVOS</a></li>
+          <li><a class="label-caps text-secondary hover:text-primary transition-colors text-xs" href="#servicios">PRIVADOS</a></li>
+        </ul>
+      </nav>
+
+      <!-- Contacto -->
+      <nav aria-label="Contacto" class="col-span-2 sm:col-span-1 lg:col-span-2">
+        <p class="label-caps text-primary mb-5 text-xs">CONTACTO</p>
+        <ul class="space-y-3">
+          <li><a class="label-caps text-secondary hover:text-primary transition-colors text-xs" href="https://wa.me/5491100000000" target="_blank" rel="noopener noreferrer">WHATSAPP</a></li>
+          <li><a class="label-caps text-secondary hover:text-primary transition-colors text-xs" href="mailto:info@nabaeseventos.com.ar">EMAIL</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="border-t border-primary/8 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+      <p class="label-caps text-secondary text-center sm:text-left" style="font-size:9px;">© 2025 NABAES EVENTOS. TODOS LOS DERECHOS RESERVADOS.</p>
+      <div class="flex gap-4" aria-hidden="true">
+        <span class="material-symbols-outlined text-secondary" style="font-size:18px;">share</span>
+        <span class="material-symbols-outlined text-secondary" style="font-size:18px;">mail</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── Hamburger ──
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  hamburger.addEventListener('click', () => {
+    const isOpen = hamburger.classList.toggle('open');
+    hamburger.setAttribute('aria-expanded', isOpen);
+    hamburger.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+    mobileMenu.classList.toggle('hidden');
+  });
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      hamburger.setAttribute('aria-label', 'Abrir menú');
+      mobileMenu.classList.add('hidden');
+    });
+  });
+
+  // ── Fade-in on scroll ──
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll('.fade-section').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
